@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio - Yurani Martínez</title>
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <!-- Estilos personalizados -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  
+  <!-- ====== NAVBAR ====== -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">Yurani Martínez</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sobremi">Sobre mí</a></li>
+          <li class="nav-item"><a class="nav-link" href="#certificaciones">Certificaciones</a></li>
+          <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ====== HEADER ====== -->
+  <header id="inicio" class="text-center d-flex align-items-center" style="height:100vh; background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('img/bg.jpg') no-repeat center/cover;">
+    <div class="container text-white">
+      <img src="img/yurani-sobremi.jpg" alt="Foto de Yurani Martínez" class="rounded-circle mb-3" width="180">
+      <h1 class="display-4">Yurani Martínez</h1>
+      <p class="lead">Tecnóloga en Desarrollo de Software | Técnica en Logística</p>
+      <a href="#sobremi" class="btn btn-primary mt-3">Conóceme</a>
+    </div>
+  </header>
+
+  <!-- ====== SOBRE MÍ ====== -->
+  <section id="sobremi" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Sobre mí</h2>
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <img src="img/yurani-sobremi.jpg" alt="Foto de Yurani" class="img-fluid rounded shadow">
+        </div>
+        <div class="col-md-6">
+          <p>Soy Tecnóloga en Desarrollo de Software y Técnica en Logística, con certificaciones en:</p>
+          <ul>
+            <li>Fundamentos de Ciberseguridad</li>
+            <li>Ingeniería de Instrucciones</li>
+            <li>Transformación Digital</li>
+            <li>Diseño UX/UI</li>
+            <li>Metodologías Ágiles</li>
+          </ul>
+          <p>Me apasiona combinar la tecnología con lo cultural, desarrollando soluciones que apoyen al sector artesanal y educativo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CERTIFICACIONES ====== -->
+  <section id="certificaciones" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-4">Certificaciones</h2>
+      <div class="row">
+        <div class="col-md-4 mb-3">
+          <div class="card h-100">
+            <div class="card-body text-center">
+              <i class="fas fa-shield-alt fa-3x mb-3"></i>
+              <h5 class="card-title">Ciberseguridad</h5>
+              <p class="card-text">Certificación en fundamentos de seguridad informática.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-3">
+          <div class="card h-100">
+            <div class="card-body text-center">
+              <i class="fas fa-lightbulb fa-3x mb-3"></i>
+              <h5 class="card-title">Metodologías Ágiles</h5>
+              <p class="card-text">Scrum, Kanban y prácticas de mejora continua.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-3">
+          <div class="card h-100">
+            <div class="card-body text-center">
+              <i class="fas fa-pencil-ruler fa-3x mb-3"></i>
+              <h5 class="card-title">UX/UI</h5>
+              <p class="card-text">Diplomado en diseño de experiencias de usuario.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== PROYECTOS ====== -->
+  <section id="proyectos" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Proyectos</h2>
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <div class="card h-100">
+            <img src="img/proyecto1.jpg" class="card-img-top" alt="Proyecto 1">
+            <div class="card-body">
+              <h5 class="card-title">Fomento Artesanal</h5>
+              <p class="card-text">Plataforma eCommerce para artesanos desarrollada con Node.js, Express y MySQL.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 mb-3">
+          <div class="card h-100">
+            <img src="img/proyecto2.jpg" class="card-img-top" alt="Proyecto 2">
+            <div class="card-body">
+              <h5 class="card-title">Sistema Guardería</h5>
+              <p class="card-text">Sistema de gestión de servicios para guardería en C# y SQL Server.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CONTACTO ====== -->
+  <section id="contacto" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-4">Contacto</h2>
+      <form class="col-md-8 mx-auto">
+        <div class="form-group">
+          <input type="text" class="form-control" placeholder="Tu nombre" required>
+        </div>
+        <div class="form-group">
+          <input type="email" class="form-control" placeholder="Tu correo" required>
+        </div>
+        <div class="form-group">
+          <textarea class="form-control" rows="5" placeholder="Tu mensaje"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Enviar mensaje</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="text-center py-4 bg-dark text-white">
+    <p>&copy; 2025 Yurani Martínez | Portafolio Personal</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

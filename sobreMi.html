@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sobre Mí - Yurani Martínez</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* =========================
+   General
+========================= */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0; padding: 0;
+    color: #333;
+    background: url('https://images.unsplash.com/photo-1557682250-1e9f5d5b1c1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080') no-repeat center center fixed;
+    background-size: cover;
+}
+body::before {
+    content: ""; position: fixed; top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(130,129,129,0.85);
+    z-index: -1;
+}
+
+/* =========================
+   Header
+========================= */
+header.header {
+    display: flex; flex-direction: column; align-items: center;
+    padding: 2rem 1rem;
+    background: url('https://images.unsplash.com/photo-1548095115-45697e29571e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080') no-repeat center center;
+    background-size: cover; background-attachment: fixed;
+    border-radius: 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    position: relative;
+}
+header.header::before {
+    content:""; position:absolute; top:0; left:0;
+    width:100%; height:100%;
+    background-color: rgba(0,0,0,0.35);
+    border-radius:20px; z-index:0;
+}
+.header-content {
+    display:flex; align-items:center; gap:1.5rem; flex-wrap:wrap;
+    justify-content:center; position:relative; z-index:1;
+}
+.perfil-img { width:160px; height:160px; border-radius:50%; object-fit:cover; box-shadow:0 6px 15px rgba(209,107,165,0.3); transition: transform 0.3s ease; }
+.perfil-img:hover { transform: scale(1.05); }
+.header-texto h1 {
+    font-family: 'Great Vibes', cursive; font-size:3rem;
+    background: linear-gradient(45deg, #ffaadf,#e43096,#f7a7c0);
+    -webkit-background-clip:text; -webkit-text-fill-color:transparent;
+    text-shadow:2px 2px 5px rgba(0,0,0,0.6); margin:0 0 0.5rem 0;
+}
+.header-texto p { margin:0; color:#f0f0f0; }
+
+/* Botón Inicio */
+.inicio-btn {
+    margin-bottom: 1rem; padding:0.6em 1.5em; font-weight:600;
+    border-radius:30px; color:#fff; background:linear-gradient(135deg,#f8a1d1,#d16ba5,#f0a6ca);
+    box-shadow:0 4px 15px rgba(209,107,165,0.3); text-decoration:none; border:none;
+    cursor:pointer; position:relative; overflow:hidden;
+}
+.inicio-btn::after {
+    content:''; position:absolute; top:0; left:-100%; width:100%; height:100%;
+    background: rgba(255,255,255,0.3); transform:skewX(-20deg); transition:all 0.5s ease;
+}
+.inicio-btn:hover::after { left:200%; }
+.inicio-btn:hover { transform: translateY(-3px) scale(1.05); }
+
+/* =========================
+   Main Layout
+========================= */
+main { display:flex; flex-wrap:wrap; justify-content:center; gap:2rem; padding:2rem 1rem; }
+article.perfil { flex:2 1 600px; }
+aside.aside-certificados-contacto { flex:1 1 300px; display:flex; flex-direction:column; gap:2rem; }
+
+/* Sections */
+section { background: rgba(255,255,255,0.95); padding:2rem; margin:0; border-radius:20px; box-shadow:0 8px 25px rgba(0,0,0,0.1); opacity:0; transform:translateY(50px); transition: all 0.8s ease-out; }
+section.show { opacity:1; transform: translateY(0); }
+
+/* Skills Pills */
+.skills .pill {
+    display:inline-block; background:linear-gradient(135deg,#d16ba5,#f0a6ca);
+    color:#fff; border-radius:25px; padding:0.5em 1em; font-size:0.9rem;
+    margin:0.3rem; box-shadow:0 3px 8px rgba(209,107,165,0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.skills .pill:hover { transform:scale(1.05); box-shadow:0 6px 15px rgba(209,107,165,0.4); }
+
+/* Certificados */
+.certificados { display:flex; flex-direction:column; gap:1rem; }
+.cert-card { display:flex; flex-direction:column; background:#fff; padding:1rem; border-radius:12px; box-shadow:0 6px 15px rgba(0,0,0,0.1); }
+.cert-card .top { display:flex; gap:1rem; align-items:center; }
+.cert-card img.cert-logo { width:50px; height:50px; object-fit:contain; }
+
+/* Footer */
+footer { background: rgba(255,255,255,0.8); text-align:center; padding:3rem 1rem 2rem; font-size:1rem; color:#555; border-top-left-radius:20px; border-top-right-radius:20px; box-shadow:0 -4px 15px rgba(0,0,0,0.05);}
+footer .social-icons a { display:inline-block; margin:0 0.5rem; font-size:1.2rem; color:#d16ba5; transition: transform 0.3s, color 0.3s; }
+footer .social-icons a:hover { color:#9c27b0; transform:translateY(-3px); }
+
+/* Responsive */
+@media(max-width:992px) { main { flex-direction:column; align-items:center; } article.perfil, aside.aside-certificados-contacto { flex:1 1 100%; } }
+@media(max-width:768px) { .header-content { flex-direction:column; text-align:center; } .inicio-btn { align-self:center; } }
+</style>
+</head>
+<body>
+
+<header class="header">
+    <a href="index.html" class="inicio-btn">🏠 Inicio</a>
+    <div class="header-content">
+        <img src="img/yurani-sobremi.jpg" alt="Foto de Yurani" class="perfil-img">
+        <div class="header-texto">
+            <h1>Yurani Martínez</h1>
+            <p>Tecnóloga en Desarrollo de Software | Técnica en Logística</p>
+        </div>
+    </div>
+</header>
+
+<main>
+    <article class="perfil">
+        <section>
+            <h2>👩‍💻 Sobre Mí</h2>
+            <p>Soy Yurani Martínez, apasionada por la tecnología y el desarrollo de software. Me interesa combinar la innovación tecnológica con lo cultural, creando soluciones digitales que generen impacto social y fortalezcan las tradiciones locales.</p>
+        </section>
+
+        <section>
+            <h2>📚 Formación Académica</h2>
+            <ul>
+                <li>Tecnóloga en Desarrollo de Software - Pascual Bravo</li>
+                <li>Técnica en Logística</li>
+                <li>Diplomado en Diseño UX (en curso)</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>🛠️ Habilidades Técnicas</h2>
+            <div class="skills">
+                <span class="pill">HTML5</span>
+                <span class="pill">CSS3</span>
+                <span class="pill">JavaScript</span>
+                <span class="pill">Node.js</span>
+                <span class="pill">Express</span>
+                <span class="pill">MySQL</span>
+                <span class="pill">SQL Server</span>
+                <span class="pill">C#</span>
+                <span class="pill">Windows Forms</span>
+            </div>
+        </section>
+
+        <section>
+            <h2>💼 Experiencia</h2>
+            <ul>
+                <li>Practicante en la Secretaría de Cultura de Medellín, Mercado de San Alejo.</li>
+                <li>Desarrollo de plataforma eCommerce "Fomento Artesanal" para artesanos.</li>
+                <li>Gestión de listas de asistencia y datos de eventos artesanales.</li>
+            </ul>
+        </section>
+    </article>
+
+    <aside class="aside-certificados-contacto">
+        <section class="certificados">
+            <h2>📜 Certificados</h2>
+            <div class="cert-card">
+                <div class="top">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Coursera_logo.svg/512px-Coursera_logo.svg.png" alt="Coursera" class="cert-logo"/>
+                    <div>
+                        <h4>UX Design</h4>
+                        <p>Coursera · may. 2024</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cert-card">
+                <div class="top">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google" class="cert-logo"/>
+                    <div>
+                        <h4>Diseño de UX</h4>
+                        <p>Google · feb. 2025</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+       <section class="contacto">
+          <h2>📬 Contacto</h2>
+          <ul>
+            <li>Email: <a href="mailto:yuranimartinez26@gmail.com">yuranimartinez26@gmail.com</a></li>
+            <li>Teléfono: <a href="tel:+573147470060">+57 314 747 0060</a></li>
+            <li>LinkedIn: <a href="https://www.linkedin.com/in/yurani-martinez-75b2001a5" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          </ul>
+       </section>
+    </aside>
+</main>
+
+<footer>
+    <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+    <div>&copy; 2025 Yurani Martínez - Desarrolladora</div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const sections = document.querySelectorAll('section');
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if(entry.isIntersecting){ entry.target.classList.add('show'); }
+        });
+    }, { threshold: 0.2 });
+    sections.forEach(section => observer.observe(section));
+});
+</script>
+</body>
+</html>
